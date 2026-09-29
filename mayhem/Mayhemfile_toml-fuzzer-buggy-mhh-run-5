@@ -1,0 +1,9 @@
+project: savantenvs/tomlplusplus
+target: toml-fuzzer-buggy-mhh-run-5
+# origin: https://app.mayhem.security/mayhemheroes/tomlplusplus/toml-fuzzer/5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+cmds:
+  - cmd: /mayhem/toml_fuzzer
+    libfuzzer: true
+    dictionary: /mayhem/mayhem/toml_fuzzer.dict
